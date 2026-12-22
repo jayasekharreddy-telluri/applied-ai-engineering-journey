@@ -1,0 +1,21 @@
+{
+    "job_title": "Applied AI Engineer",
+    "required_skills": [
+        "Python",
+        "Gemini APIs",
+        "RAG",
+        "FastAPI"
+    ],
+    "candidate_skills": [
+        "Python",
+        "FastAPI"
+    ],
+    "missing_skills": [
+        "Gemini APIs",
+        "RAG"
+    ],
+    "matched_skills": 2,
+    "total_required_skills": 4,
+    "skill_match_percentage": 50.0,
+    "recommendation": "Needs improvement"
+}
