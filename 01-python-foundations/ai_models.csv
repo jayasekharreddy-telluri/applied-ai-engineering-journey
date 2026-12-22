@@ -1,0 +1,4 @@
+Model Name,Provider,Tokens
+chatgopt-embedding-3-large,OpenAI,1000
+gpt-4,OpenAI,5000
+bert-base-uncased,HuggingFace,2000
