@@ -5,6 +5,7 @@ requires-python = ">=3.10"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "google-genai>=2.33.0",
+    "gradio>=6.34.0",
     "openai>=3.76.1",
     "python-dotenv>=1.2.4",
     "tiktoken>=0.14.0",
